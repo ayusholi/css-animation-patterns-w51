@@ -1,12 +1,7 @@
 # Notes
 
-## Overview
+Last updated: 2026-12-19T14:00:02.101Z
 
-Work in progress.
+## Progress
 
-## TODO
-
-- [ ] Define requirements
-- [ ] Implement core functionality
-- [ ] Add tests
-- [ ] Write documentation
+- prevent XSS vulnerability in output
